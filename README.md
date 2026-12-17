@@ -5,13 +5,12 @@
 Heimdall is a Python toolkit for implementing and benchmarking tokenizers for single-cell foundation models. Please cite our preprint if you use Heimdall in your work:
 
 ```latex
-@article{haber2025heimdall,
-  title={HEIMDALL: A Modular Framework for Tokenization in Single-Cell Foundation Models},
+@article{haber2026heimdall,
+  title={Heimdall: Disentangling tokenizer design in single-cell foundation models},
   author={Haber, Ellie and Alam, Shahul and Ho, Nicholas and Liu, Renming and Trop, Evan and Liang, Shaoheng and Yang, Muyu and Krieger, Spencer and Ma, Jian},
-  journal={bioRxiv},
-  pages={2025--11},
-  year={2025},
-  publisher={Cold Spring Harbor Laboratory}
+  journal={Cell Genomics},
+  year={2026},
+  publisher={Elsevier}
 }
 ```
 
